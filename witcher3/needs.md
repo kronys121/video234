@@ -30,10 +30,9 @@
 ## 3. Картинки
 **Уже есть в репозитории:** Switch (`switch.png`, `switch_grey_black.png`), PS4, PS5, Tegra X1, логотипы Saber, Digital Foundry, CD Projekt, Cyberpunk, обложка Witcher 3, Геральт-вырезка, картридж SNES.
 
-**Добавлено в `witcher3/cut/`:** коробка Witcher 3 для Switch, логотип Switch, Switch 2, заставка Nintendo Direct, обложки «Каменных сердец» и «Крови и вина».
+**Добавлено в `witcher3/cut/`:** коробка Witcher 3 для Switch, логотип Switch, Switch 2, заставка Nintendo Direct, обложки «Каменных сердец» и «Крови и вина», русский логотип «Ведьмак: Дикая охота» (704×284, прозрачный фон).
 
 **Осталось добавить:**
-- логотип The Witcher 3 (присланный логотип от The Witcher 2, он не подходит);
 - логотип Opus (необязательно, иначе нарисую плашкой);
 - картридж Switch (необязательно, есть коробка).
 
